@@ -12,4 +12,4 @@ This is program template
 by Fsx
 */
 Finishing ./utils/MyOkHttp.java,
-modify permission 
+modify permission # EasyTiktok
